@@ -140,7 +140,7 @@ app.post('/api/shares/:token/decline', asyncRoute(async (req, res) => {
 
 app.use('/api', (_req, res) => res.status(404).json({ error: 'API route not found.' }));
 app.use(express.static(clientDist));
-app.get('*', (_req, res) => res.sendFile(path.join(clientDist, 'index.html')));
+// app.get('*', (_req, res) => res.sendFile(path.join(clientDist, 'index.html')));
 
 app.use((err, _req, res, _next) => {
   console.error(err);
