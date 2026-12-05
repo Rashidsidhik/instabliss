@@ -12,7 +12,7 @@ const app = express();
 const port = process.env.PORT || 4000;
 const clientDist = fileURLToPath(new URL('../client/dist/', import.meta.url));
 
-app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173' }));
+app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'https://imaginative-sprite-6e22d6.netlify.app' }));
 app.use(express.json({ limit: '10kb' }));
 
 const asyncRoute = (handler) => (req, res, next) =>
